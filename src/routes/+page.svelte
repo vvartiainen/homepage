@@ -1,26 +1,23 @@
 <script>
-	import { Separator } from '$lib/components/ui/separator';
-	import Timeline from '$lib/components/timeline.svelte';
-	import ContactMe from '$lib/components/contactme.svelte';
-	import Tech from '$lib/components/tech.svelte';
-	import About from '$lib/components/about.svelte';
-	import Nav from '$lib/components/nav.svelte';
+	import Nav from '../lib/components/nav.svelte';
+	import About from '../lib/components/about.svelte';
+	import Projects from '../lib/components/projects.svelte';
+	import Experience from '../lib/components/experience.svelte';
+	import ContactMe from '../lib/components/contactme.svelte';
 </script>
 
+<svelte:head>
+	<title>Ville Vartiainen — Senior Software Engineer</title>
+	<meta
+		name="description"
+		content="I’m Ville Vartiainen, a senior software engineer in Turku, Finland. Explore my work in full-stack development, cloud infrastructure and AI coding tools."
+	/>
+</svelte:head>
+
 <Nav />
-
-<Separator id="about" class="mb-16 mt-6" />
-
-<About />
-
-<Separator id="tech" class="mb-16 mt-16" />
-
-<Tech />
-
-<Separator id="projects" class="mb-16 mt-16" />
-
-<Timeline />
-
-<Separator class="mb-16 mt-16" />
-
+<main>
+	<About />
+	<Projects />
+	<Experience />
+</main>
 <ContactMe />

@@ -1,16 +1,38 @@
 # vartiainen.io
 
-This repository contains my homepage, created with Svelte & TailwindCSS.
+My personal portfolio, built with SvelteKit and prerendered as static HTML.
+The Agent Platform screenshots use demo data. The Inter font is self-hosted
+under the [SIL Open Font License](static/inter-license.txt).
 
-Built as a static webpage and deployed to Github Pages using Github Actions:
-[https://vvartiainen.github.io/homepage/](https://vvartiainen.github.io/homepage/)
+## Development
 
-Yeah I know, SSR and responsive frameworks for a static hobby site,
-but I just wanted to try these out. :)
+Use Node.js 24 and npm.
+
+```sh
+npm ci
+npm run dev
+```
+
+## Verification
+
+```sh
+npm run check
+npm run lint
+npm test -- --run
+BASE_PATH=/homepage npm run build
+BASE_PATH=/homepage npm run preview
+```
+
+The preview serves the GitHub Pages build at `/homepage/`. Omit `BASE_PATH`
+from both commands to build and preview at the site root.
 
 ## Releasing
 
-```sh
-git tag <version> && git push && git push --tags
+Pushing a version tag triggers the GitHub Pages workflow for
+[the deployed portfolio](https://vvartiainen.github.io/homepage/).
 
+```sh
+git tag <version>
+git push
+git push --tags
 ```

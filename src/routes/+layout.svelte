@@ -1,10 +1,6 @@
 <script>
 	import '../app.css';
+	let { children } = $props();
 </script>
 
-<svelte:head>
-	<title>Portfolio</title>
-	<meta name="Portfolio - Ville Vartiainen" content="Portfolio - Ville Vartiainen" />
-</svelte:head>
-
-<slot />
+{@render children()}
