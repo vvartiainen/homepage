@@ -9,25 +9,27 @@
 		<div class="eyebrow">Experience</div>
 		<h2>A decade in software.</h2>
 		<p>
-			I’ve worked at a startup and in consulting, building software for the mobility, banking and
-			energy sectors.
+			I’m an all-rounder who likes to take a problem from the first idea to production. I’ve worked
+			at a startup and in consulting, building software for the mobility, banking and energy
+			sectors.
 		</p>
 	</div>
 	<div class="areas">
 		<h3><Code2 /> Full-stack development</h3>
 		<p>
-			I work directly with the people who use my software, from sketching out a workflow to shipping
-			a React app and the services behind it.
+			I’m at home in every part of an application, from the interface to the backend and the
+			database. I like working closely with the people who use it, and I pick up whatever the
+			project needs next.
 		</p>
 		<h3><Cloud /> Cloud & data</h3>
 		<p>
-			I build event-driven services on AWS, automate deployments with Terraform and tune PostgreSQL
-			queries for large time-series datasets.
+			I design cloud systems, automate how they’re deployed and keep them running. When something is
+			slow or breaks in production, I enjoy tracking down why.
 		</p>
 		<h3><Workflow /> Working with AI agents</h3>
 		<p>
-			I split work across coding agents, give them ways to ask questions and check the results
-			through code review and end-to-end tests.
+			AI agents are part of my everyday work. I plan what to build, run several agents side by side
+			and review what they deliver. When a tool I need doesn’t exist, I build it.
 		</p>
 	</div>
 </section>
