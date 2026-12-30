@@ -6,7 +6,13 @@ it('includes the project tour and contact links in the static page', () => {
 	const { body } = render(Page);
 	expect(body).toContain('Explore the platform');
 	expect(body).not.toContain('.lab.vartiainen.io');
-	expect(body).toContain('href="mailto:ville@vartiainen.io"');
+	expect(body).toContain('href="https://github.com/vvartiainen"');
+	expect(body).toContain('href="https://www.linkedin.com/in/ville-vartiainen-9b1552112/"');
+});
+
+it('keeps email addresses out of the static page', () => {
+	const { body, head } = render(Page);
+	expect(head + body).not.toMatch(/mailto:|[\w.+-]+@[\w-]+\.\w/);
 });
 
 it('gives each section link a unique destination', () => {

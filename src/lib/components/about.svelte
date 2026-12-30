@@ -1,6 +1,7 @@
 <script>
 	import ArrowDown from '@lucide/svelte/icons/arrow-down';
 	import github from '../github-mark.svg';
+	import linkedin from '../linkedin-mark.svg';
 	import portrait from '../profilepic.png';
 	import knot from '../knot.webp';
 </script>
@@ -21,12 +22,7 @@
 			><img src={github} alt="" width="24" height="24" /></a
 		>
 		<a href="https://www.linkedin.com/in/ville-vartiainen-9b1552112/" aria-label="LinkedIn"
-			><svg viewBox="0 0 24 24" width="23" height="23" fill="currentColor" aria-hidden="true"
-				><path
-					fill-rule="evenodd"
-					d="M2 0h20q2 0 2 2v20q0 2-2 2H2q-2 0-2-2V2Q0 0 2 0zm3.25 3a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zM3.5 9v11.5H7V9zm5.8 0v11.5h3.5v-6c0-3.4 4.3-3.8 4.3 0v6h3.5v-6.8c0-5.8-5.5-6.2-7.9-3.2V9z"
-				/></svg
-			></a
+			><img src={linkedin} alt="" width="23" height="23" /></a
 		>
 	</div>
 	<div class="art"><img src={knot} alt="" width="1320" height="1200" /></div>

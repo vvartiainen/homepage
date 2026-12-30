@@ -1,6 +1,7 @@
 <script>
-	import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right';
 	import ArrowUp from '@lucide/svelte/icons/arrow-up';
+	import github from '../github-mark.svg';
+	import linkedin from '../linkedin-mark.svg';
 </script>
 
 <footer id="contact">
@@ -11,10 +12,15 @@
 	</svg>
 	<div class="wrap">
 		<h2>Get in touch</h2>
-		<a class="email" href="mailto:ville@vartiainen.io">ville@vartiainen.io <ArrowUpRight /></a>
+		<div class="social">
+			<a href="https://www.linkedin.com/in/ville-vartiainen-9b1552112/">
+				<img src={linkedin} alt="" width="20" height="20" /> LinkedIn
+			</a>
+			<a href="https://github.com/vvartiainen">
+				<img src={github} alt="" width="20" height="20" /> GitHub
+			</a>
+		</div>
 		<nav aria-label="Footer">
-			<a href="https://github.com/vvartiainen">GitHub</a>
-			<a href="https://www.linkedin.com/in/ville-vartiainen-9b1552112/">LinkedIn</a>
 			<a href="https://github.com/vvartiainen/homepage">Site source</a>
 			<a class="top" href="#top">Back to top <ArrowUp size={16} /></a>
 		</nav>
@@ -42,15 +48,28 @@
 		opacity: 0.62;
 		pointer-events: none;
 	}
-	.email {
-		margin-block: 20px 70px;
-		font-size: clamp(22px, 2.3vw, 32px);
-		color: var(--accent);
-		font-weight: 530;
-		letter-spacing: -0.04em;
+	.social {
+		position: relative;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 12px;
+		margin-block: 26px 70px;
 	}
-	.email:hover {
+	.social a {
+		min-height: 50px;
+		padding-inline: 22px;
+		border: 1px solid #ffffff3d;
+		border-radius: 30px;
+		background: #ffffff14;
+		font-weight: 560;
+		gap: 11px;
+	}
+	.social a:hover {
 		color: white;
+		background: #ffffff2b;
+	}
+	.social img {
+		filter: brightness(0) invert(1);
 	}
 	nav {
 		border-top: 1px solid #ffffff36;

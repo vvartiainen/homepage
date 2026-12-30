@@ -1,8 +1,8 @@
 <script lang="ts">
 	import ArrowRight from '@lucide/svelte/icons/arrow-right';
-	import Server from '@lucide/svelte/icons/server';
 	import dashboard from '../platform/agent-server.webp';
 	import mark from '../platform/mark.svg';
+	import Homelab from './homelab.svelte';
 	import Tour from './tour.svelte';
 
 	let tour: Tour;
@@ -32,16 +32,7 @@
 	</article>
 	<Tour bind:this={tour} />
 
-	<div class="lab">
-		<div class="icon"><Server size={28} strokeWidth={1.7} /></div>
-		<div>
-			<h3>My homelab</h3>
-			<p>
-				I run my own services and experiment with NixOS in my spare time. The same mini PC that runs
-				my coding agents also streams games to my TV.
-			</p>
-		</div>
-	</div>
+	<Homelab />
 </section>
 
 <style>
@@ -127,31 +118,6 @@
 			transform: translate(-4px, -4px);
 		}
 	}
-	.lab {
-		display: flex;
-		gap: 24px;
-		align-items: flex-start;
-		margin: 48px clamp(32px, 4vw, 58px) 0;
-	}
-	.icon {
-		display: grid;
-		place-items: center;
-		border-radius: 16px;
-		color: var(--accent);
-		background: #eae8ff;
-		width: 60px;
-		height: 60px;
-		flex-shrink: 0;
-	}
-	h3 {
-		font-size: 25px;
-		letter-spacing: -0.05em;
-		font-weight: 620;
-		margin-bottom: 8px;
-	}
-	.lab p {
-		max-width: 760px;
-	}
 	@media (max-width: 840px) {
 		article {
 			display: block;
@@ -172,15 +138,6 @@
 		.preview img {
 			width: 115%;
 			border-radius: 10px;
-		}
-		.lab {
-			margin: 40px 4% 0;
-			gap: 14px;
-		}
-		.icon {
-			width: 45px;
-			height: 45px;
-			border-radius: 12px;
 		}
 	}
 </style>
