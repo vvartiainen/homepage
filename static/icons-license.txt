@@ -1,4 +1,4 @@
-The Claude, Codex, Antigravity and OpenCode icons come from
+The Claude, Codex, GitHub Copilot, Antigravity and OpenCode icons come from
 @lobehub/icons-static-svg 1.107.0. The T3 Code logo comes from
 https://github.com/pingdotgg/t3code. Both are under the MIT License below.
 The logos are trademarks of their owners.

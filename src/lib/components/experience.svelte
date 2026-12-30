@@ -5,6 +5,7 @@
 	import Workflow from '@lucide/svelte/icons/workflow';
 	import claude from '../tools/claude.svg';
 	import codex from '../tools/codex.svg';
+	import copilot from '../tools/github-copilot.svg';
 	import antigravity from '../tools/antigravity.svg';
 	import opencode from '../tools/opencode.svg';
 	import t3code from '../tools/t3-code.svg';
@@ -12,6 +13,7 @@
 	const tools = [
 		['Claude', claude],
 		['Codex', codex],
+		['GitHub Copilot', copilot],
 		['Antigravity', antigravity],
 		['OpenCode', opencode],
 		['T3 Code', t3code]
