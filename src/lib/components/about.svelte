@@ -19,12 +19,12 @@
 	</p>
 	<div class="actions">
 		<a href="#projects" class="pill">View projects <ArrowDown size={18} /></a>
-		<a href="https://github.com/vvartiainen" aria-label="GitHub"
-			><img src={github} alt="" width="24" height="24" /></a
-		>
-		<a href="https://www.linkedin.com/in/ville-vartiainen-9b1552112/" aria-label="LinkedIn"
-			><img src={linkedin} alt="" width="23" height="23" /></a
-		>
+		<a href="https://github.com/vvartiainen" aria-label="GitHub">
+			<img src={github} alt="" width="24" height="24" />
+		</a>
+		<a href="https://www.linkedin.com/in/ville-vartiainen-9b1552112/" aria-label="LinkedIn">
+			<img src={linkedin} alt="" width="23" height="23" />
+		</a>
 	</div>
 	<div class="art"><img src={knot} alt="" width="1320" height="1200" /></div>
 </section>

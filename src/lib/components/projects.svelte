@@ -21,9 +21,9 @@
 				It started with code, but it’s built for any kind of agent workflow or automation. Under the
 				hood it’s Go, Rust and Svelte.
 			</p>
-			<button aria-haspopup="dialog" onclick={() => tour.open()}
-				>Tour the platform <ArrowRight size={19} /></button
-			>
+			<button aria-haspopup="dialog" onclick={() => tour.open()}>
+				Tour the platform <ArrowRight size={19} />
+			</button>
 		</div>
 		<div class="preview">
 			<img

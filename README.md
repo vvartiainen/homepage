@@ -7,7 +7,7 @@ are under the [MIT License](static/icons-license.txt).
 
 ## Development
 
-Use Node.js 24 and npm.
+Use Node.js 26 and npm.
 
 ```sh
 npm ci
@@ -20,17 +20,14 @@ npm run dev
 npm run check
 npm run lint
 npm test -- --run
-BASE_PATH=/homepage npm run build
-BASE_PATH=/homepage npm run preview
+npm run build
+npm run preview
 ```
-
-The preview serves the GitHub Pages build at `/homepage/`. Omit `BASE_PATH`
-from both commands to build and preview at the site root.
 
 ## Releasing
 
 Pushing a version tag triggers the GitHub Pages workflow for
-[the deployed portfolio](https://vvartiainen.github.io/homepage/).
+[vartiainen.io](https://vartiainen.io/).
 
 ```sh
 git tag <version>
