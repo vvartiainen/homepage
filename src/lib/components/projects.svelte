@@ -14,11 +14,15 @@
 			<div class="eyebrow">Featured personal project</div>
 			<h2><img src={mark} width="38" height="38" alt="" /> Agent Platform</h2>
 			<p>
-				I built a self-hosted platform for coding agents with Go, Rust and Svelte. Each agent
-				tackles an issue in its own container and opens a pull request for me to review.
+				This is my take on a self-hosted software factory. Coding agents work in parallel, each in
+				its own container without access to my credentials, and open pull requests for me to review.
+			</p>
+			<p>
+				It started with code, but it’s built for any kind of agent workflow or automation. Under the
+				hood it’s Go, Rust and Svelte.
 			</p>
 			<button aria-haspopup="dialog" onclick={() => tour.open()}
-				>Explore the platform <ArrowRight size={19} /></button
+				>Tour the platform <ArrowRight size={19} /></button
 			>
 		</div>
 		<div class="preview">
@@ -73,6 +77,9 @@
 		width: 0.9em;
 		height: auto;
 	}
+	p + p {
+		margin-top: 12px;
+	}
 	button {
 		display: inline-flex;
 		align-items: center;
@@ -106,6 +113,9 @@
 		position: absolute;
 		width: max(115%, 620px);
 		height: auto;
+		min-height: 104%;
+		object-fit: cover;
+		object-position: top left;
 		border-radius: 15px;
 		border: 1px solid #c9c6eb;
 		box-shadow:

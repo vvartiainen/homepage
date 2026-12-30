@@ -14,7 +14,7 @@
 			name: 'Agent Server',
 			image: server,
 			alt: 'Overview of four active runs, one waiting for an answer',
-			text: 'I can see which agents are still working and which ones need me. Here, one of four runs is waiting for a decision.'
+			text: 'Agent Server runs multi-step workflows across projects and pauses when it needs my input. Here, four runs are active and one is waiting for a decision.'
 		},
 		{
 			name: 'Agent Hub',

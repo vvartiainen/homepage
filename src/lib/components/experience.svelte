@@ -23,28 +23,26 @@
 		<div class="eyebrow">Experience</div>
 		<h2>A decade in software.</h2>
 		<p>
-			I’m an all-rounder who likes to take a problem from the first idea to production. I’ve worked
-			at a startup and in consulting, building software for the mobility, banking and energy
-			sectors.
+			I’m an all-rounder who takes problems from the first idea to production. At a startup and in
+			consulting, I’ve built software for the mobility, banking and energy sectors, led technical
+			direction and mentored other developers.
 		</p>
 	</div>
 	<div class="areas">
 		<h3><DraftingCompass /> Software architecture</h3>
 		<p>
-			I like working out how a system should fit together: where the boundaries go, what to keep
-			simple and which trade-offs are worth making. Then I help build it and see how those choices
-			hold up.
+			I work out how a system fits together: where the boundaries go, what to keep simple and which
+			trade-offs are worth making. Then I build it and live with those choices in production.
 		</p>
 		<h3><Code2 /> Full-stack development</h3>
 		<p>
-			I’m at home in every part of an application, from the interface to the backend and the
-			database. I like working closely with the people who use it, and I pick up whatever the
-			project needs next.
+			I work across the whole application, from the interface down to the database. I stay close to
+			the people using what I build, and step in wherever a project has gaps.
 		</p>
 		<h3><Cloud /> Cloud & data</h3>
 		<p>
-			I design cloud systems, automate how they’re deployed and keep them running. When something is
-			slow or breaks in production, I enjoy tracking down why.
+			I design cloud systems and data pipelines, automate deployments and keep it all running in
+			production. When a service or a large database slows down, I track down why.
 		</p>
 		<h3><Workflow /> AI & developer tooling</h3>
 		<p>

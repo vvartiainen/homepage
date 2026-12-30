@@ -12,6 +12,7 @@
 	</svg>
 	<div class="wrap">
 		<h2>Get in touch</h2>
+		<p>The easiest way to reach me is a message on LinkedIn.</p>
 		<div class="social">
 			<a href="https://www.linkedin.com/in/ville-vartiainen-9b1552112/">
 				<img src={linkedin} alt="" width="20" height="20" /> LinkedIn
@@ -47,6 +48,10 @@
 		stroke: #9c89ff;
 		opacity: 0.62;
 		pointer-events: none;
+	}
+	p {
+		margin-top: 14px;
+		color: #c9c6e4;
 	}
 	.social {
 		position: relative;

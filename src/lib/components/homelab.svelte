@@ -31,8 +31,8 @@
 			Icon: GitBranch,
 			tools: [
 				['Forgejo', 'Git hosting and CI'],
-				['Agent Platform', 'My coding agents'],
-				['Temporal', 'Agent workflows'],
+				['Agent Platform', 'My agent workflows'],
+				['Temporal', 'Workflow engine'],
 				['PostgreSQL', 'Database']
 			]
 		},
@@ -55,8 +55,9 @@
 		<div>
 			<h3>My homelab</h3>
 			<p>
-				I self-host these services on a mini PC at home and keep the setup in Git as NixOS and
-				OpenTofu code. It also runs Home Assistant for my smart home.
+				Agent Platform runs on a mini PC at home, alongside the rest of my self-hosted services. I
+				keep the setup in Git as NixOS and OpenTofu code. It also runs Home Assistant for my smart
+				home.
 			</p>
 		</div>
 	</div>

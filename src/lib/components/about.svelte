@@ -11,10 +11,11 @@
 		<img width="50" height="50" src={portrait} alt="" />
 		Hi, I’m Ville Vartiainen
 	</div>
-	<h1>Senior Software<br /><span>Engineer.</span></h1>
+	<h1>Software Engineer<br /><span>& Architect.</span></h1>
 	<p>
-		Based in Turku, Finland. I work across software architecture, full‑stack development, cloud and
-		developer tooling, with a wide range of AI tools at work and in my own projects.
+		I’m a senior software engineer in Turku, Finland, with ten years across architecture, full‑stack
+		and cloud. I also build developer tools, and use a wide range of AI tools at work and in my own
+		projects.
 	</p>
 	<div class="actions">
 		<a href="#projects" class="pill">View projects <ArrowDown size={18} /></a>
@@ -52,7 +53,7 @@
 			0 3px 8px #3923ac12;
 	}
 	h1 {
-		font-size: clamp(47px, 6.05vw, 80px);
+		font-size: clamp(42px, 5.6vw, 74px);
 		line-height: 1.02;
 		letter-spacing: -0.068em;
 		font-weight: 635;
@@ -119,7 +120,7 @@
 			height: 43px;
 		}
 		h1 {
-			font-size: min(12.1vw, 70px);
+			font-size: min(10.6vw, 70px);
 			margin: 20px auto 17px;
 		}
 		p {
