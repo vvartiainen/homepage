@@ -26,15 +26,16 @@
 		<h2>A decade in software.</h2>
 		<p>
 			I’m an all-rounder who takes problems from the first idea to production. At a startup and in
-			consulting, I’ve built software for the mobility, banking and energy sectors, led technical
-			direction and mentored other developers.
+			consulting, I’ve built software for the mobility, banking and energy sectors, taken part in
+			architecture decisions and helped mentor other developers.
 		</p>
 	</div>
 	<div class="areas">
 		<h3><DraftingCompass /> Software architecture</h3>
 		<p>
-			I work out how a system fits together: where the boundaries go, what to keep simple and which
-			trade-offs are worth making. Then I build it and live with those choices in production.
+			I like working out how a system fits together: where the boundaries go, what to keep simple
+			and which trade-offs are worth making. I enjoy being part of those discussions, and then
+			building what we decide on.
 		</p>
 		<h3><Code2 /> Full-stack development</h3>
 		<p>
@@ -43,7 +44,7 @@
 		</p>
 		<h3><Cloud /> Cloud & data</h3>
 		<p>
-			I design cloud systems and data pipelines, automate deployments and keep it all running in
+			I build cloud systems and data pipelines, automate deployments and keep it all running in
 			production. When a service or a large database slows down, I track down why.
 		</p>
 		<h3><Workflow /> AI & developer tooling</h3>

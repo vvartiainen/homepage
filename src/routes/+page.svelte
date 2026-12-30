@@ -7,10 +7,10 @@
 </script>
 
 <svelte:head>
-	<title>Ville Vartiainen — Software Engineer & Architect</title>
+	<title>Ville Vartiainen — Senior Software Engineer</title>
 	<meta
 		name="description"
-		content="I’m Ville Vartiainen, a senior software engineer in Turku, Finland. I work across software architecture, full-stack development, cloud infrastructure and developer tooling."
+		content="I’m Ville Vartiainen, a senior software engineer in Turku, Finland. I work across full-stack development, cloud, software architecture and developer tooling."
 	/>
 </svelte:head>
 
