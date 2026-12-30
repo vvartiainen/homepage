@@ -1,4 +1,5 @@
 <script>
+	import DraftingCompass from '@lucide/svelte/icons/drafting-compass';
 	import Code2 from '@lucide/svelte/icons/code-2';
 	import Cloud from '@lucide/svelte/icons/cloud';
 	import Workflow from '@lucide/svelte/icons/workflow';
@@ -18,7 +19,7 @@
 </script>
 
 <section id="experience" class="wrap">
-	<div>
+	<div class="summary">
 		<div class="eyebrow">Experience</div>
 		<h2>A decade in software.</h2>
 		<p>
@@ -28,6 +29,12 @@
 		</p>
 	</div>
 	<div class="areas">
+		<h3><DraftingCompass /> Software architecture</h3>
+		<p>
+			I like working out how a system should fit together: where the boundaries go, what to keep
+			simple and which trade-offs are worth making. Then I help build it and see how those choices
+			hold up.
+		</p>
 		<h3><Code2 /> Full-stack development</h3>
 		<p>
 			I’m at home in every part of an application, from the interface to the backend and the
@@ -39,10 +46,11 @@
 			I design cloud systems, automate how they’re deployed and keep them running. When something is
 			slow or breaks in production, I enjoy tracking down why.
 		</p>
-		<h3><Workflow /> Working with AI agents</h3>
+		<h3><Workflow /> AI & developer tooling</h3>
 		<p>
-			AI agents are part of my everyday work. I plan what to build, run several agents side by side
-			and review what they deliver. When a tool I need doesn’t exist, I build it.
+			AI agents are part of my everyday work. I plan what to build, run several side by side and
+			review what they deliver. I also build tools that make development faster and more reliable,
+			from automated code checks to my own agent platform.
 		</p>
 		<ul aria-label="AI tools I use">
 			{#each tools as [name, icon] (name)}
@@ -60,6 +68,11 @@
 		padding-block: 84px 118px;
 		margin-top: 78px;
 		border-top: 1px solid var(--line);
+	}
+	.summary {
+		position: sticky;
+		top: 60px;
+		align-self: start;
 	}
 	h2 {
 		max-width: 7em;
@@ -107,6 +120,9 @@
 			display: block;
 			padding-block: 50px 72px;
 			margin-top: 50px;
+		}
+		.summary {
+			position: static;
 		}
 		.areas {
 			margin-top: 38px;

@@ -13,8 +13,8 @@
 	</div>
 	<h1>Senior Software<br /><span>Engineer.</span></h1>
 	<p>
-		Based in Turku, Finland. I build full‑stack applications and cloud infrastructure, and I work
-		with a wide range of AI tools, both professionally and in my own projects.
+		Based in Turku, Finland. I work across software architecture, full‑stack development, cloud and
+		developer tooling, with a wide range of AI tools at work and in my own projects.
 	</p>
 	<div class="actions">
 		<a href="#projects" class="pill">View projects <ArrowDown size={18} /></a>

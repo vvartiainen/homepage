@@ -10,7 +10,7 @@
 	<title>Ville Vartiainen — Senior Software Engineer</title>
 	<meta
 		name="description"
-		content="I’m Ville Vartiainen, a senior software engineer in Turku, Finland. I build full-stack applications and cloud infrastructure, and work with a wide range of AI tools."
+		content="I’m Ville Vartiainen, a senior software engineer in Turku, Finland. I work across software architecture, full-stack development, cloud infrastructure and developer tooling."
 	/>
 </svelte:head>
 
