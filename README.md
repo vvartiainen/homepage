@@ -7,7 +7,9 @@ are under the [MIT License](static/icons-license.txt).
 
 ## Development
 
-Use Node.js 26 and npm.
+With [direnv](https://direnv.net/) and Nix, `direnv allow` loads Node.js 26 and
+puts the project's tools on the path. `nix develop` starts the same shell by
+hand. Without Nix, install Node.js 26.
 
 ```sh
 npm ci
