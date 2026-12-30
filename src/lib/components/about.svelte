@@ -13,8 +13,8 @@
 	</div>
 	<h1>Senior Software<br /><span>Engineer.</span></h1>
 	<p>
-		Based in Turku, Finland. I build full‑stack applications, cloud infrastructure and tools for AI
-		coding agents.
+		Based in Turku, Finland. I’m an AI‑native developer building full‑stack applications and cloud
+		infrastructure, and I work extensively with tools like Claude, Codex and Antigravity.
 	</p>
 	<div class="actions">
 		<a href="#projects" class="pill">View projects <ArrowDown size={18} /></a>
