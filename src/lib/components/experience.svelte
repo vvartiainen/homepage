@@ -9,8 +9,8 @@
 		<div class="eyebrow">Experience</div>
 		<h2>A decade in software.</h2>
 		<p>
-			I started out building APIs at a mobility startup. Since then, I’ve worked as a consultant on
-			financial services and industrial data platforms.
+			I’ve worked at a startup and in consulting, building software for the mobility, banking and
+			energy sectors.
 		</p>
 	</div>
 	<div class="areas">
