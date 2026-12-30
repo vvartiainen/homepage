@@ -2,6 +2,19 @@
 	import Code2 from '@lucide/svelte/icons/code-2';
 	import Cloud from '@lucide/svelte/icons/cloud';
 	import Workflow from '@lucide/svelte/icons/workflow';
+	import claude from '../tools/claude.svg';
+	import codex from '../tools/codex.svg';
+	import antigravity from '../tools/antigravity.svg';
+	import opencode from '../tools/opencode.svg';
+	import t3code from '../tools/t3-code.svg';
+
+	const tools = [
+		['Claude', claude],
+		['Codex', codex],
+		['Antigravity', antigravity],
+		['OpenCode', opencode],
+		['T3 Code', t3code]
+	];
 </script>
 
 <section id="experience" class="wrap">
@@ -31,6 +44,11 @@
 			AI agents are part of my everyday work. I plan what to build, run several agents side by side
 			and review what they deliver. When a tool I need doesn’t exist, I build it.
 		</p>
+		<ul aria-label="AI tools I use">
+			{#each tools as [name, icon] (name)}
+				<li><img src={icon} alt="" width="20" height="20" /> {name}</li>
+			{/each}
+		</ul>
 	</div>
 </section>
 
@@ -64,6 +82,25 @@
 		padding-top: 28px;
 		margin-top: 28px;
 		border-top: 1px solid var(--line);
+	}
+	ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+		margin: 22px 0 0;
+		padding: 0;
+		list-style: none;
+	}
+	li {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		padding: 9px 12px 9px 10px;
+		border: 1px solid var(--line);
+		border-radius: 30px;
+		background: white;
+		font-size: 14px;
+		font-weight: 560;
 	}
 	@media (max-width: 760px) {
 		section {

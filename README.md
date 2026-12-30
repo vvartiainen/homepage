@@ -2,7 +2,8 @@
 
 My personal portfolio, built with SvelteKit and prerendered as static HTML.
 The Agent Platform screenshots use demo data. The Inter font is self-hosted
-under the [SIL Open Font License](static/inter-license.txt).
+under the [SIL Open Font License](static/inter-license.txt). The AI tool icons
+are under the [MIT License](static/icons-license.txt).
 
 ## Development
 
