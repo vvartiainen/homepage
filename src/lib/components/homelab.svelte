@@ -92,7 +92,7 @@
 		place-items: center;
 		border-radius: 16px;
 		color: var(--accent);
-		background: #eae8ff;
+		background: var(--icon-bg);
 		width: 60px;
 		height: 60px;
 		flex-shrink: 0;

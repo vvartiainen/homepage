@@ -91,9 +91,10 @@
 		width: min(94%, 960px, max(720px, 98vh));
 		max-width: none;
 		max-height: 92dvh;
-		border: 0;
+		border: 1px solid var(--line);
 		padding: clamp(18px, 3vw, 32px);
 		border-radius: 24px;
+		background: var(--surface);
 		color: var(--ink);
 		overscroll-behavior: contain;
 	}
@@ -121,16 +122,16 @@
 		padding: 9px;
 		color: inherit;
 		cursor: pointer;
-		background: #f0effa;
+		background: var(--surface-subtle);
 	}
 	button:hover,
 	label:hover {
-		background: #e4e0ff;
+		background: var(--surface-hover);
 	}
 	.screens {
 		display: grid;
 		grid-template-columns: repeat(6, 1fr);
-		background: #f3f2fb;
+		background: var(--surface-subtle);
 		border-radius: 14px;
 		padding: 4px;
 		margin: 24px 0 16px;

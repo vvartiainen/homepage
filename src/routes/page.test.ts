@@ -24,3 +24,8 @@ it('gives each section link a unique destination', () => {
 		expect(ids.filter((id) => id === link)).toHaveLength(1);
 	}
 });
+
+it('renders the theme toggle defaulting to dark mode', () => {
+	const { body } = render(Page);
+	expect(body).toContain('aria-label="Switch to light mode"');
+});

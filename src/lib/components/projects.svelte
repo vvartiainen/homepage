@@ -45,12 +45,10 @@
 		display: grid;
 		grid-template-columns: 46% 54%;
 		overflow: hidden;
-		background: linear-gradient(110deg, white 41%, #e5e2ff 97%);
-		border: 1px solid #fff;
+		background: var(--card-bg);
+		border: 1px solid var(--card-border);
 		border-radius: 30px;
-		box-shadow:
-			0 15px 48px #382ea110,
-			0 2px 6px #382ea10a;
+		box-shadow: var(--card-shadow);
 	}
 	.copy {
 		padding: clamp(32px, 4vw, 58px) 28px clamp(32px, 4vw, 58px) clamp(32px, 4vw, 58px);
@@ -101,7 +99,7 @@
 		z-index: 1;
 	}
 	button:hover {
-		color: #3725c5;
+		color: var(--accent-hover);
 		text-decoration: underline;
 		text-underline-offset: 4px;
 	}
@@ -117,10 +115,8 @@
 		object-fit: cover;
 		object-position: top left;
 		border-radius: 15px;
-		border: 1px solid #c9c6eb;
-		box-shadow:
-			0 16px 70px #4434bd21,
-			0 0 0 7px #ffffff90;
+		border: 1px solid var(--preview-border);
+		box-shadow: var(--preview-shadow);
 		transition: transform 450ms ease;
 	}
 	@media (prefers-reduced-motion: no-preference) {
@@ -132,7 +128,7 @@
 		article {
 			display: block;
 			border-radius: 24px;
-			background: linear-gradient(white 45%, #e4dfff);
+			background: var(--card-bg-mobile);
 		}
 		.copy {
 			padding: 30px 7% 0;

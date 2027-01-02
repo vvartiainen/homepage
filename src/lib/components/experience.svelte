@@ -11,12 +11,12 @@
 	import t3code from '../tools/t3-code.svg';
 
 	const tools = [
-		['Claude', claude],
-		['Codex', codex],
-		['GitHub Copilot', copilot],
-		['Antigravity', antigravity],
-		['OpenCode', opencode],
-		['T3 Code', t3code]
+		{ name: 'Claude', icon: claude, mono: false },
+		{ name: 'Codex', icon: codex, mono: false },
+		{ name: 'GitHub Copilot', icon: copilot, mono: true },
+		{ name: 'Antigravity', icon: antigravity, mono: false },
+		{ name: 'OpenCode', icon: opencode, mono: true },
+		{ name: 'T3 Code', icon: t3code, mono: false }
 	];
 </script>
 
@@ -54,8 +54,8 @@
 			from automated code checks to my own agent platform.
 		</p>
 		<ul aria-label="AI tools I use">
-			{#each tools as [name, icon] (name)}
-				<li><img src={icon} alt="" width="20" height="20" /> {name}</li>
+			{#each tools as { name, icon, mono } (name)}
+				<li><img class={{ mono }} src={icon} alt="" width="20" height="20" /> {name}</li>
 			{/each}
 		</ul>
 	</div>
@@ -112,9 +112,12 @@
 		padding: 9px 12px 9px 10px;
 		border: 1px solid var(--line);
 		border-radius: 30px;
-		background: white;
+		background: var(--surface);
 		font-size: 14px;
 		font-weight: 560;
+	}
+	li img.mono {
+		filter: var(--mono-icon-filter);
 	}
 	@media (max-width: 760px) {
 		section {
