@@ -1,6 +1,25 @@
-<script>
+<script lang="ts">
+	import { onMount } from 'svelte';
 	import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right';
+	import Moon from '@lucide/svelte/icons/moon';
+	import Sun from '@lucide/svelte/icons/sun';
 	import { asset } from '$app/paths';
+
+	let theme = $state<'dark' | 'light'>('dark');
+
+	onMount(() => {
+		theme = document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
+	});
+
+	function toggleTheme() {
+		theme = theme === 'dark' ? 'light' : 'dark';
+		document.documentElement.dataset.theme = theme;
+		try {
+			localStorage.setItem('theme', theme);
+		} catch {
+			// Ignore storage errors in restricted browsing modes.
+		}
+	}
 </script>
 
 <header id="top" class="wrap">
@@ -12,12 +31,28 @@
 		<a href="#projects">Projects</a>
 		<a href="#experience">Experience</a>
 	</nav>
-	<a class="pill" href="#contact">Get in touch <ArrowUpRight size={17} /></a>
+	<div class="header-actions">
+		<button
+			type="button"
+			class="theme-toggle"
+			onclick={toggleTheme}
+			aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+			title={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+		>
+			{#if theme === 'dark'}
+				<Sun size={18} />
+			{:else}
+				<Moon size={18} />
+			{/if}
+		</button>
+		<a class="pill" href="#contact">Get in touch <ArrowUpRight size={17} /></a>
+	</div>
 </header>
 
 <style>
 	header,
-	nav {
+	nav,
+	.header-actions {
 		display: flex;
 		align-items: center;
 	}
@@ -25,6 +60,33 @@
 	header {
 		justify-content: space-between;
 		min-height: 88px;
+	}
+
+	.header-actions {
+		gap: 10px;
+	}
+
+	.theme-toggle {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 44px;
+		height: 44px;
+		border-radius: 50%;
+		border: 1px solid var(--line);
+		background: var(--surface);
+		color: var(--ink);
+		cursor: pointer;
+		transition:
+			color 180ms,
+			background 180ms,
+			border-color 180ms;
+	}
+
+	.theme-toggle:hover {
+		color: var(--accent);
+		border-color: var(--accent);
+		background: var(--surface-subtle);
 	}
 
 	.brand {
@@ -37,7 +99,7 @@
 		gap: 37px;
 		font-weight: 530;
 		font-size: 15px;
-		color: #41435b;
+		color: var(--nav-text);
 	}
 
 	nav a {
@@ -63,6 +125,10 @@
 			justify-content: space-between;
 			font-size: 14px;
 			gap: 8px;
+		}
+		.theme-toggle {
+			width: 38px;
+			height: 38px;
 		}
 		.pill {
 			gap: 5px;

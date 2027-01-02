@@ -47,10 +47,8 @@
 	}
 	.intro img {
 		border-radius: 50%;
-		border: 2px solid white;
-		box-shadow:
-			0 0 0 1px #3923ac1a,
-			0 3px 8px #3923ac12;
+		border: 2px solid var(--portrait-border);
+		box-shadow: var(--portrait-shadow);
 	}
 	h1 {
 		font-size: clamp(47px, 6.05vw, 80px);
@@ -60,7 +58,7 @@
 		margin: 24px 0 22px -0.05em;
 	}
 	span {
-		background: linear-gradient(110deg, #4940db, #8b53ef);
+		background: var(--hero-gradient);
 		background-clip: text;
 		color: transparent;
 	}
@@ -80,11 +78,15 @@
 		width: 42px;
 		height: 44px;
 	}
+	.actions a:not(.pill) img {
+		filter: var(--mono-icon-filter);
+	}
 	.pill {
 		margin-right: 12px;
 		padding-inline: 24px;
 		min-height: 51px;
 		background-color: var(--accent);
+		color: white;
 		box-shadow: 0 5px 16px #4735d82e;
 		font-size: 15px;
 		gap: 18px;
@@ -96,7 +98,7 @@
 		right: -2%;
 		width: 49%;
 		transform: translateY(-50%);
-		background: radial-gradient(ellipse, #b9aaff4f, transparent 68%);
+		background: var(--art-glow);
 	}
 	.art img {
 		width: 100%;

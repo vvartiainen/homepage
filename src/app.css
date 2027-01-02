@@ -6,10 +6,40 @@
 }
 
 :root {
-	--ink: #151629;
-	--text: #53586f;
-	--line: #dedee8;
-	--accent: #5b4fe9;
+	color-scheme: dark;
+	--bg: #0c0d1a;
+	--bg-gradient: linear-gradient(
+		#0c0d1a 80px,
+		#101124 290px,
+		#191836 655px,
+		#101124 1080px,
+		#0c0d1a 1500px
+	);
+	--ink: #f1f2f9;
+	--text: #a5a8c0;
+	--nav-text: #c2c4d8;
+	--line: #252742;
+	--accent: #8e84ff;
+	--accent-hover: #a79fff;
+	--pill-bg: #f1f2f9;
+	--pill-text: #111226;
+	--pill-hover-bg: #7c70ff;
+	--pill-hover-text: #ffffff;
+	--surface: #141528;
+	--surface-subtle: #1c1d36;
+	--surface-hover: #262748;
+	--card-bg: linear-gradient(110deg, #141528 41%, #23204d 97%);
+	--card-bg-mobile: linear-gradient(#141528 45%, #23204d);
+	--card-border: #2a2c4a;
+	--card-shadow: 0 15px 48px #00000055, 0 2px 6px #00000033;
+	--preview-border: #34365c;
+	--preview-shadow: 0 16px 70px #00000066, 0 0 0 7px #ffffff14;
+	--icon-bg: #23204d;
+	--hero-gradient: linear-gradient(110deg, #8e84ff, #c084fc);
+	--art-glow: radial-gradient(ellipse, #6d5ce840, transparent 68%);
+	--portrait-border: #2a2c4a;
+	--portrait-shadow: 0 0 0 1px #ffffff1a, 0 3px 8px #00000044;
+	--mono-icon-filter: brightness(0) invert(1);
 	--width: min(88%, 1160px);
 	font:
 		16px Inter,
@@ -17,6 +47,43 @@
 	color: var(--ink);
 	letter-spacing: -0.02em;
 	scroll-padding-top: 32px;
+}
+
+:root[data-theme='light'] {
+	color-scheme: light;
+	--bg: #ffffff;
+	--bg-gradient: linear-gradient(
+		white 80px,
+		#faf9ff 290px,
+		#ebe9ff 655px,
+		#fafaff 1080px,
+		white 1500px
+	);
+	--ink: #151629;
+	--text: #53586f;
+	--nav-text: #41435b;
+	--line: #dedee8;
+	--accent: #5b4fe9;
+	--accent-hover: #3725c5;
+	--pill-bg: var(--ink);
+	--pill-text: #ffffff;
+	--pill-hover-bg: #4334ca;
+	--pill-hover-text: #ffffff;
+	--surface: #ffffff;
+	--surface-subtle: #f3f2fb;
+	--surface-hover: #e4e0ff;
+	--card-bg: linear-gradient(110deg, white 41%, #e5e2ff 97%);
+	--card-bg-mobile: linear-gradient(white 45%, #e4dfff);
+	--card-border: #ffffff;
+	--card-shadow: 0 15px 48px #382ea110, 0 2px 6px #382ea10a;
+	--preview-border: #c9c6eb;
+	--preview-shadow: 0 16px 70px #4434bd21, 0 0 0 7px #ffffff90;
+	--icon-bg: #eae8ff;
+	--hero-gradient: linear-gradient(110deg, #4940db, #8b53ef);
+	--art-glow: radial-gradient(ellipse, #b9aaff4f, transparent 68%);
+	--portrait-border: #ffffff;
+	--portrait-shadow: 0 0 0 1px #3923ac1a, 0 3px 8px #3923ac12;
+	--mono-icon-filter: none;
 }
 
 * {
@@ -32,14 +99,7 @@ p {
 }
 
 body {
-	background: linear-gradient(
-			white 80px,
-			#faf9ff 290px,
-			#ebe9ff 655px,
-			#fafaff 1080px,
-			white 1500px
-		)
-		no-repeat;
+	background: var(--bg-gradient) no-repeat var(--bg);
 }
 
 a {
@@ -97,8 +157,8 @@ p {
 
 .pill {
 	border-radius: 30px;
-	background: var(--ink);
-	color: white;
+	background: var(--pill-bg);
+	color: var(--pill-text);
 	padding: 0 21px;
 	min-height: 44px;
 	font-size: 14px;
@@ -108,8 +168,8 @@ p {
 }
 
 .pill:hover {
-	background: #4334ca;
-	color: white;
+	background: var(--pill-hover-bg);
+	color: var(--pill-hover-text);
 	transform: translateY(-2px);
 }
 
